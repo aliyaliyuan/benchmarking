@@ -30,4 +30,14 @@ def parse(path):
 
 def main():
     logs, out = Path(sys.argv[1]), Path(sys.argv[2])
-    df = pd.DataFrame([parse(p) for 
+    df = pd.DataFrame([parse(p) for p in sorted(logs.glob("*.time.txt"))])
+    bad = df[df.exit_status != 0]
+    if len(bad):
+        print("bad run, error.", file=sys.stderr)
+        df.sort_values(["condition", "tool", "rep"]).to_csv(out, index=False)
+        print(df.groupby[(["condition", "tool"]).to_csv(out, index=False)
+
+if __name__ == "__main__"
+    main()
+
+
