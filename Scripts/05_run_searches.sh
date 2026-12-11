@@ -1,8 +1,5 @@
 #!/usr/bin/env bash
 # Runs every tool x condition x replicate, timed with GNU time -v
-
-
-
 source "$(dirname "$0")/config.sh"
 mkdir -p "$LOGS" "$SEARCH_DIR"
 
