@@ -12,6 +12,7 @@ bash Scripts/run_all.sh
 2. **Install MSFragger by hand.** Can't download via conda. Download it and set `MSFRAGGER_JAR` in `config.sh`.
 3. **List the raw files** to use in `data/selected_files.txt` (one name per line)
 
+NOTE: All tools have GUIs, but using bash scripts was simpler for this project. The focus is on the tools, not GUI experience.
 
 ## Pipeline
 
