@@ -1,4 +1,4 @@
-### Current Progress & Testing
+### Set up
 PREFIX=/home/ahaas4/anaconda3 
 
 Followed these instructions for getting human FASTA: https://docs.thermofisher.com/r/Proteome-Discoverer-3.1-Familiarization-Guide/en-US1604629259v1
